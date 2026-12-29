@@ -1,0 +1,13 @@
+[project]
+name = "paper-trading-lab"
+version = "0.1.0"
+description = "Paper trading bot, local dashboard and backtests on Alpaca market data"
+requires-python = ">=3.12"
+dependencies = [
+    "alpaca-py>=0.44.0",
+    "pandas>=3.0.6",
+    "python-dotenv>=1.2.4",
+]
+
+[tool.uv]
+package = false
